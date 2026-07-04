@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RankUp · Privacy & Terms</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .hero-icon { font-size: 48px; }
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 24px;
+    }
+    .card-grid .content-card {
+      text-align: center;
+      padding: 32px 24px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .card-grid .content-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+    .card-grid .content-card .icon-big {
+      font-size: 48px;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .card-grid .content-card h3 {
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .card-grid .content-card p {
+      color: var(--text-secondary);
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span>R</span><span>ankUp</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms & Conditions</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-icon">⚡</div>
+      <h1>RankUp <span class="highlight">Legal</span></h1>
+      <p>Your privacy and trust matter to us. Review our policies below.</p>
+    </div>
+  </section>
+
+  <main class="content-section">
+    <div class="container">
+      <div class="card-grid">
+        <a href="privacy-policy.html" style="text-decoration: none;">
+          <div class="content-card">
+            <span class="icon-big">🔐</span>
+            <h3>Privacy Policy</h3>
+            <p>Learn how we collect, use, and protect your data.</p>
+          </div>
+        </a>
+        <a href="terms-and-conditions.html" style="text-decoration: none;">
+          <div class="content-card">
+            <span class="icon-big">📜</span>
+            <h3>Terms & Conditions</h3>
+            <p>Understand the rules and guidelines for using RankUp.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="brand"><span>R</span><span>ankUp</span></div>
+      <div class="meta">
+        <span>&copy; 2026 RankUp</span>
+        <a href="mailto:rankup.apps@gmail.com">rankup.apps@gmail.com</a>
+        <span class="version">v1.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuToggle').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
